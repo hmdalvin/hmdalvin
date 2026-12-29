@@ -5,7 +5,7 @@
 - 🌱 I’m currently learning Python, C++, Javascript etc.
 - 💞️ I’m looking to collaborate on Python or Javascript Project
 - 📫 How to reach me :
-    - Instagram : @hmdalvin
+    - [Instagram](https://www.instagram.com/hmdalvin/)
     - [Linkedin](https://www.linkedin.com/in/hmdalvin/)
     - Email : aafian987@gmail.com
     - Facebook : Ahmad Alfianto
