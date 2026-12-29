@@ -6,5 +6,6 @@
 - 💞️ I’m looking to collaborate on Python or Javascript Project
 - 📫 How to reach me :
     - Instagram : @hmdalvin
+    - [Linkedin](https://www.linkedin.com/in/hmdalvin/)
     - Email : aafian987@gmail.com
     - Facebook : Ahmad Alfianto
