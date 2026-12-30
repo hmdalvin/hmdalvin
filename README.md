@@ -1,5 +1,5 @@
 # About Me
-- 👋 Hi, I’m Amad Alfianto
+- 👋 Hi, I’m Ahmad Alfianto
 - 😀 You can call me alvin
 - 👀 I’m interested in design, programming and music
 - 🌱 I’m currently learning Python, C++, Javascript etc.
